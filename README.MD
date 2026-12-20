@@ -95,6 +95,8 @@ Many-to-many relationships are implemented using pivot tables:
 5. Dummy Data Population
 6. Data Integration Validation
 7. SQL Query Practice
+
+## Next Project
 8. Database Administration & Optimization
 
 ## Project Progress
